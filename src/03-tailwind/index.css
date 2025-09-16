@@ -1,0 +1,6 @@
+
+/* Importa os estilos de base/reset do Tailwind v4 */
+@import "tailwindcss/preflight";
+
+/* Importa as classes de utilidade do Tailwind v4 */
+@import "tailwindcss/utilities";

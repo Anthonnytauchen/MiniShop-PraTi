@@ -1,0 +1,15 @@
+/* === SKELETON === */
+
+/* Uma única @keyframes que usa as nossas variáveis de tema */
+@keyframes skeletonLoading {
+  0% { background-color: var(--color-skeleton-start); }
+  100% { background-color: var(--color-skeleton-end); }
+}
+
+.skeletonCard { border: 1px solid var(--color-border); border-radius: 8px; background-color: var(--color-surface); }
+.skeletonImage { aspect-ratio: 1 / 1; animation: skeletonLoading 1.5s infinite alternate; }
+.skeletonContent { padding: 1rem; }
+.skeletonTitle { height: 2.8em; width: 80%; margin-bottom: 1rem; animation: skeletonLoading 1.5s infinite alternate; border-radius: 4px; }
+.skeletonFooter { display: flex; justify-content: space-between; }
+.skeletonPrice, .skeleton-rating { height: 1.25rem; width: 30%; animation: skeletonLoading 1.5s infinite alternate; border-radius: 4px; }
+.skeletonButton { height: 48px; width: 100%; margin-top: 1rem; animation: skeletonLoading 1.5s infinite alternate; border-radius: 8px; }

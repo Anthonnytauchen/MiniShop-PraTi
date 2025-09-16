@@ -1,0 +1,9 @@
+btn { padding: 0.75rem 1.5rem; font-size: 1rem; font-weight: 500; border-radius: 8px; border: 2px solid transparent; cursor: pointer; transition: all 200ms; }
+.btn:focus-visible { outline: 4px auto var(--color-primary); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn.btn-solid { background-color: var(--color-primary); color: white; }
+.btn.btn-solid:hover:not(:disabled) { opacity: 0.9; }
+.btn.btn-outline { background-color: transparent; border-color: var(--color-primary); color: var(--color-primary); }
+.btn.btn-outline:hover:not(:disabled) { background-color: var(--color-primary); color: white; }
+.btn.btn-ghost { background-color: transparent; border-color: transparent; color: var(--color-primary); }
+.btn.btn-ghost:hover:not(:disabled) { background-color: var(--color-primary); color: white; }
